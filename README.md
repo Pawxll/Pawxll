@@ -3,3 +3,5 @@
 
 
 ͜𓏼✚ "Candy candy caNDY, CANDY F𖹭R ALL!!!"
+<img width="733" height="220" alt="sealfetti&#39;s strawpage" src="https://github.com/user-attachments/assets/5f360434-b3ca-4975-aeef-de71660f9fae" />
+Dni list : Pr𖹭shipper,Darkshipper,anything pr𖹭blematic,me𖹭wism,spawnism
