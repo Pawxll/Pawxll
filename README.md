@@ -1,5 +1,4 @@
-![Crinkled Confetti](https://nocookie.net)
-![Crinkled Confetti](./confetti.gif)
+
 
 
 
