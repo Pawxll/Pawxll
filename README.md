@@ -1,1 +1,2 @@
-<img width="736" height="736" alt="Tak berjudul231_20261231182943" src="https://github.com/user-attachments/assets/b70852cc-5c4d-4a9c-9592-cd2b0cf61da5" />
+[![Hits](https://hits.sh/github.com/Pawxll.svg?label=C%F0%96%B9%ADndies%20Given&color=b1dfff&labelColor=ffb9e2&logo=4chan)](https://hits.sh/github.com/Pawxll/)<img width="736" height="736" alt="1000129737" src="https://github.com/user-attachments/assets/927cb968-0f35-43b2-8b4c-179b2be39a82" />
+<img width="735" height="638" alt="1000129738" src="https://github.com/user-attachments/assets/bf552b51-f3b9-4fc8-99e3-4f09e5148f47" />
