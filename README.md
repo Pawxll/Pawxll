@@ -24,6 +24,24 @@ Dandy x pebble
 Coal x bobette
 Razzle x Dazzle
 Gourdy x Sprout
+Bassie x Soulvester
+Till x mizi
+luka x till
+Coolkid x Bluudud
+Coolkid x 7n7 (or any survivors)
+Coolkid x Pr3ttyPrincess
+Guest666 x Noob
+-----------
+🍬🍭ྀི ⫶ Fandom INT ship list
+Mizi x Sua
+Astro x Sprout
+Shelly x Vee
+Sprout x shrimpo
+Shrimpo x dandy
+Astro x Dandy
+Noob x 7n7
+Elliot x 7n7
+[more coming soon]
 
 
   
