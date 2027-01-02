@@ -8,7 +8,7 @@ Darkshipping
 Proshipping  
 L0l1
 Racist
-N$FW Artists
+N-FW Artists
 3pst3In jokes
 Comshippers
 AI "Artists"
